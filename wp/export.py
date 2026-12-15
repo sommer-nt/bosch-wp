@@ -43,6 +43,8 @@ def mappe_bytes(e: dict, r: dict, katalog: dict, pdf: bytes | None = None) -> by
         h = HY.gewaehlt(e, r, D.hydraulik()) if r.get("gewaehlt") else None
         if h and D.hydraulik_bild(h["id"]).exists():
             z.write(D.hydraulik_bild(h["id"]), f"Hydraulik_{h['id']}.png")
+        for v in (D.verdrahtung(h["id"]) if h else []):   # Elektroverdrahtung zur Hydraulik
+            z.write(D.hydraulik_bild(v), f"Verdrahtung_{v}.png")
         for a in ((r.get("mfh") or {}).get("auswahl") or []):   # Stücklisten der Musterlösungen (Bestellvorschläge)
             sl = D.stueckliste(a["zelle"].get("loesung"))
             if sl:

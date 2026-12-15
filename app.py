@@ -471,6 +471,11 @@ def hydraulik_bereich(r: dict, e: dict) -> None:
         st.markdown(hyd_bild_voll(gew["id"]), unsafe_allow_html=True)
         st.caption("Musterlösungen mit diesem Schema: " + ", ".join(D.mit_bv(n_) for n_ in gew["loesungen"])
 )
+        vd_ = D.verdrahtung(gew["id"])
+        if vd_:
+            with st.expander(f"Elektroverdrahtung ({len(vd_)} {'Seiten' if len(vd_) > 1 else 'Seite'})"):
+                for v_ in vd_:
+                    st.markdown(hyd_bild_voll(v_), unsafe_allow_html=True)
     alle = st.toggle(f"Alle {len(liste)} Hydrauliken zeigen", key="hyd_alle")
     zeigen = liste if alle else (passend or liste[:4])
     for x in zeigen:

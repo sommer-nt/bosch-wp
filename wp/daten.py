@@ -94,3 +94,9 @@ def stuecklisten() -> dict:
 def stueckliste(loesung: str | None) -> dict | None:
     """Stückliste einer Musterlösung (bv_nr, summe, gruppen[titel, pos[]]) oder None."""
     return stuecklisten()["loesungen"].get(loesung) if loesung else None
+
+
+def verdrahtung(sid: str | None) -> list[str]:
+    """Bild-IDs der Elektroverdrahtung zu einem Hydraulikschema (daten/hydrauliken/<id>_vd<n>.png), sonst []."""
+    s = next((x for x in hydraulik()["schemata"] if x["id"] == sid), None) if sid else None
+    return [v for v in (s or {}).get("verdrahtung", []) if hydraulik_bild(v).exists()]

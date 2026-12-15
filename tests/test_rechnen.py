@@ -242,8 +242,9 @@ def test_pdf_ohne_leerseiten(tmp_path):
         datei = tmp_path / "a.pdf"
         datei.write_bytes(B.pdf_bytes(e, rechne(e), D.geraete(), D.katalog()))
         seiten = subprocess.run(["pdftotext", "-layout", str(datei), "-"], capture_output=True, text=True).stdout.split("\f")[:-1]
-        zeilen = [len([z for z in p.splitlines() if z.strip()]) for p in seiten]
-        assert len(seiten) <= 7 and min(zeilen) >= 6, (s["name"], zeilen)
+        haupt = [p for p in seiten if "Anhang: Elektroverdrahtung" not in p]   # Anhang: Pläne als Bild, kaum Text
+        zeilen = [len([z for z in p.splitlines() if z.strip()]) for p in haupt]
+        assert len(haupt) <= 7 and min(zeilen) >= 6, (s["name"], zeilen)
 
 
 def test_heizkreise():

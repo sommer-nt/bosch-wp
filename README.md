@@ -156,7 +156,14 @@ Speicher über 4 WE (Leistungskennzahl NL 4).
 
 Übernahme der Daten: `python tools/hydraulik_import.py ORDNER…` (entpackte ZIP-Ordner; erzeugt `daten/hydrauliken.json`
 und `daten/hydrauliken/*.jpg`), danach `python tools/excel_import.py --nur-einbetten`. Logik in `wp/hydraulik.py` und
-`<script id="hydkern">` (Test vergleicht beide). Fernwärme-Ordner (ohne Wärmepumpe) werden nicht übernommen.
+`<script id="hydkern">` (Test vergleicht beide). Fernwärme-Ordner (ohne Wärmepumpe) und Ordner „ALT“ (alte Fassungen)
+werden nicht übernommen.
+
+Elektroverdrahtung: Zu jedem Schema übernimmt der Import die Verdrahtungsseiten als `daten/hydrauliken/<id>_vd<n>.png`
+(Bosch-Schemata: Seiten „Elektroverdrahtung“; Planungszeichnungen: Folgeseiten mit Klemmen-/Spannungs-/Bus-Angaben,
+ohne Hinweis-/Textseiten). Stand 12/2026: 58 Schemata, alle mit Verdrahtung (133 Seiten), damit alle 62 Musterlösungen.
+Anzeige im Reiter „Hydraulik“ aufklappbar unter dem gewählten Schema, im Ausdruck/PDF als Anhang „Elektroverdrahtung“
+(je zwei Pläne pro Seite) und in der Projektmappe.
 
 ### Stücklisten der Bestellvorschläge
 

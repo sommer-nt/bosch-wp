@@ -4,8 +4,9 @@
     python tools/excel_import.py --nur-einbetten
 
 Durchsucht die entpackten ZIP-Ordner (z. B. „1.1_Monoenergetisch/…/1.1.3.7_16WE_58kW_CS5001AW42/Techn_Doku“) nach
-- Hydraulikschemata (PDF: Bosch-Schemata 6721…, Planungszeichnungen „…_1ug“) → Bild der ersten Seite
-  in daten/hydrauliken/<id>.png (220 dpi, bis 2600 px, Farbpalette – scharf und klein),
+- Hydraulikschemata (PDF: Bosch-Schemata 6721…, Planungszeichnungen „…_1ug“) → Bild der Hydraulikseite
+  in daten/hydrauliken/<id>.png (220 dpi, bis 2600 px, Farbpalette – scharf und klein), dazu die Seiten der
+  Elektroverdrahtung als daten/hydrauliken/<id>_vd<n>.png (Hinweis-/Textseiten werden nicht übernommen),
 - WP-Auslegungen aus dem Excel-Werkzeug („Auslegung WP …“, „WP-Auslegung_S …“) → Eingabewerte (PLZ, θe, Heizgrenze,
   W/m², Fläche bzw. kW, Personen, Lastprofil, Sperrzeit, Kriterium, Vorlauf, Wärmepumpe) für den Rechenkern,
 und schreibt daten/hydrauliken.json. Ordnerstruktur: 1.x Bestand, 2.x Neubau; x.1 monoenergetisch, 1.2 bivalent,
@@ -162,9 +163,29 @@ def hydraulik_seite(pdf: Path) -> int:
     return 1
 
 
-def bild(pdf: Path, ziel: Path) -> None:
+RX_ELEKTRO = re.compile(r"Klemm|230\s*V|400\s*V|CAN[- ]?BUS|EMS[- ]?Bus|Elektroverdrahtung", re.I)
+
+
+def verdrahtung_seiten(pdf: Path) -> list[int]:
+    """Seiten mit Elektroverdrahtung: Bosch-Schemata mit Überschrift „Elektroverdrahtung“; Planungszeichnungen
+    („…_1ug“, „…_Flow“ …) ab Seite 2 mit Klemmen-/Spannungs-/Bus-Angaben und wenig Fließtext (keine Hinweisseiten)."""
+    seiten = text(pdf).split("\f")[:-1]
+    hyd = hydraulik_seite(pdf)
+    bosch = any(next((z.strip() for z in s.splitlines() if z.strip()), "").startswith("Elektroverdrahtung") for s in seiten)
+    out = []
+    for i, s in enumerate(seiten, 1):
+        erste = next((z.strip() for z in s.splitlines() if z.strip()), "")
+        if bosch:
+            if erste.startswith("Elektroverdrahtung"):
+                out.append(i)
+        elif i > hyd and len(RX_ELEKTRO.findall(s)) >= 2 and len(re.findall(r"[A-Za-zÄÖÜäöüß]{4,}", s)) < 130:
+            out.append(i)
+    return out
+
+
+def bild(pdf: Path, ziel: Path, seite_nr: int | None = None) -> None:
     from PIL import Image
-    seite = str(hydraulik_seite(pdf))
+    seite = str(seite_nr or hydraulik_seite(pdf))
     with tempfile.TemporaryDirectory() as tmp:
         subprocess.run(["pdftoppm", "-r", "220", "-f", seite, "-l", seite, "-png", str(pdf), str(Path(tmp) / "s")], check=True)
         png = next(Path(tmp).glob("s*.png"))
@@ -177,9 +198,11 @@ def bild(pdf: Path, ziel: Path) -> None:
 def matrix_geraet(info: dict) -> tuple[str | None, int]:
     """Wärmepumpe aus der Kostenübersicht (daten/mfh_matrix.json): gleiche Tabelle, Betriebsweise, Warmwasser und WE."""
     m = json.loads((HIER / "daten" / "mfh_matrix.json").read_text(encoding="utf-8"))
-    sys_ = "hybrid" if info["system"] in ("hybrid", "bivalent") else "mono"
-    z = [c for c in m["zellen"] if c["tabelle"] == info["gebaeude"] and c["system"] == sys_ and c["ww"] == info["ww"] and c["we"] == info["we"]]
-    return (z[0]["geraet"], z[0]["n"]) if z else (None, 1)
+    for sys_ in ([info["system"], "hybrid"] if info["system"] == "bivalent" else [info["system"] if info["system"] == "hybrid" else "mono"]):
+        z = [c for c in m["zellen"] if c["tabelle"] == info["gebaeude"] and c["system"] == sys_ and c["ww"] == info["ww"] and c["we"] == info["we"]]
+        if z:
+            return z[0]["geraet"], z[0]["n"]
+    return None, 1
 
 
 def main(ordner: list[str]) -> None:
@@ -190,8 +213,8 @@ def main(ordner: list[str]) -> None:
             if not f.is_file():
                 continue
             nr_teil = next((p for p in f.parts if RX_LOES.match(p)), None)
-            if not nr_teil or art(f) is None:
-                continue
+            if not nr_teil or art(f) is None or any(p.lower() in ("alt", "archiv", "old") for p in f.parts):
+                continue                                              # alte Fassungen („ALT“-Ordner) nicht übernehmen
             nr = ".".join(RX_LOES.match(nr_teil).groups())
             info = einordnen(f.parent, nr)
             if info["system"] == "fernwaerme":
@@ -218,8 +241,13 @@ def main(ordner: list[str]) -> None:
                 sid = schema_id(f, nr, schemata, inhalt)
                 if sid not in schemata:
                     bild(f, BILDER / f"{sid}.png")
+                    vd = []
+                    for k, seite in enumerate(verdrahtung_seiten(f), 1):   # Elektroverdrahtung als eigene Bilder
+                        bild(f, BILDER / f"{sid}_vd{k}.png", seite)
+                        vd.append(f"{sid}_vd{k}")
                     schemata[sid] = {"id": sid, "datei": f.name, "titel": schema_titel(f, info["ordner"], nr), "loesungen": [],
-                                     "hps": "HPS" in f.stem.upper()}   # Wohnungsstationen mit E-Nacherwärmung (45-°C-Netz)
+                                     "hps": "HPS" in f.stem.upper(),   # Wohnungsstationen mit E-Nacherwärmung (45-°C-Netz)
+                                     "verdrahtung": vd}
                 if nr not in schemata[sid]["loesungen"]:
                     schemata[sid]["loesungen"].append(nr)
                 if sid not in L["schemata"]:

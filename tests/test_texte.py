@@ -67,6 +67,8 @@ def test_projektmappe():
     h = HY.gewaehlt(e, r, D.hydraulik())
     stl = {f"Stueckliste_{D.stueckliste(a['zelle']['loesung'])['bv_nr']}.csv" for a in r["mfh"]["auswahl"]}
     assert stl
+    vd = {f"Verdrahtung_{v}.png" for v in D.verdrahtung(h["id"])}
+    assert vd
     assert set(z.namelist()) == {"WP-Auslegung_Muster_MFH.json", "Kurzbericht.txt", "WP-Auslegung_Muster_MFH.pdf",
-                                 f"Hydraulik_{h['id']}.png"} | stl
+                                 f"Hydraulik_{h['id']}.png"} | stl | vd
     assert "Hydraulik" in z.read("Kurzbericht.txt").decode("utf-8")

@@ -828,4 +828,19 @@ def pdf_bytes(e: dict, r: dict, daten: dict, katalog: dict) -> bytes:
     pdf.schrift_(7.4, False, GRAU)
     pdf.multi_cell(184, 3.8, pdf.t(T.HAFTUNG + (" Preise: unverbindliche Preisempfehlung ohne MwSt." if preise else "")),
                    align="J", new_x="LMARGIN", new_y="NEXT")
+    # Anhang: Elektroverdrahtung zur gewählten Hydraulik, je zwei Pläne pro Seite (wie der Ausdruck in index.html)
+    hv = HY.gewaehlt(e, r, D.hydraulik()) if g else None
+    vd = D.verdrahtung(hv["id"]) if hv else []
+    from PIL import Image
+    for k in range(0, len(vd), 2):
+        pdf.add_page()
+        pdf.titel("Anhang: Elektroverdrahtung" + (f" ({k // 2 + 1}/{(len(vd) + 1) // 2})" if len(vd) > 2 else ""))
+        for v in vd[k:k + 2]:
+            with Image.open(D.hydraulik_bild(v)) as im_:
+                verh = im_.height / im_.width
+            h_ = min(184.0 * verh, 116.0)
+            w_ = h_ / verh
+            y = pdf.get_y() + 1
+            pdf.image(str(D.hydraulik_bild(v)), x=13 + (184 - w_) / 2, y=y, w=w_)
+            pdf.set_y(y + h_ + 3)
     return bytes(pdf.output())

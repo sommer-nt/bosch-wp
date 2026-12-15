@@ -137,3 +137,26 @@ def test_bivalent_eigene_hydraulik():
     r = rechne(x)
     assert x["auslegung"] == "hybrid" and r["mfh"]["system"] == "bivalent"
     assert all(a["zelle"]["system"] == "bivalent" for a in r["mfh"]["auswahl"])
+
+
+def test_verdrahtung_zu_jeder_musterloesung():
+    """Jedes Schema hat seine Elektroverdrahtung als Bild; jede Musterlösung erreicht so mindestens einen Verdrahtungsplan."""
+    for s in LIB["schemata"]:
+        assert s["verdrahtung"], s["id"]
+        assert all(D.hydraulik_bild(v).exists() for v in s["verdrahtung"]), s["id"]
+        assert D.verdrahtung(s["id"]) == s["verdrahtung"]
+    for L in LIB["loesungen"]:
+        assert any(D.verdrahtung(sid) for sid in L["schemata"]), L["id"]
+
+
+def test_pdf_mit_verdrahtungsanhang(tmp_path):
+    """PDF: Anhang „Elektroverdrahtung“ mit allen Plänen der gewählten Hydraulik, je zwei pro Seite."""
+    import subprocess
+    from wp import bericht as B
+    e = mfh_eingabe("neubau", 10, "dle")
+    r = M.rechne(e, D.geraete(), D.katalog(), D.mfh())
+    h = HY.gewaehlt(e, r, LIB)
+    datei = tmp_path / "a.pdf"
+    datei.write_bytes(B.pdf_bytes(e, r, D.geraete(), D.katalog()))
+    seiten = subprocess.run(["pdftotext", str(datei), "-"], capture_output=True, text=True).stdout.split("\f")
+    assert sum("Anhang: Elektroverdrahtung" in p for p in seiten) == (len(D.verdrahtung(h["id"])) + 1) // 2

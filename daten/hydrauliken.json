@@ -11,6 +11,10 @@
     "2.1.3.7"
    ],
    "hps": false,
+   "verdrahtung": [
+    "10WE_2CS8800_BP500-7EM_vd1",
+    "10WE_2CS8800_BP500-7EM_vd2"
+   ],
    "serien": [
     "CS8800"
    ],
@@ -36,6 +40,10 @@
     "2.1.2.5"
    ],
    "hps": true,
+   "verdrahtung": [
+    "10WE_2L_2CS8800_PBE_HPS_vd1",
+    "10WE_2L_2CS8800_PBE_HPS_vd2"
+   ],
    "serien": [
     "CS8800"
    ],
@@ -60,6 +68,9 @@
     "2.1.3.5"
    ],
    "hps": false,
+   "verdrahtung": [
+    "12WE_29KW_CS5001_BP500_1ug_vd1"
+   ],
    "serien": [
     "CS5001"
    ],
@@ -84,6 +95,10 @@
     "2.1.2.6"
    ],
    "hps": true,
+   "verdrahtung": [
+    "14WE_2L_3CS8800_2BP-7EM_HPS_vd1",
+    "14WE_2L_3CS8800_2BP-7EM_HPS_vd2"
+   ],
    "serien": [
     "CS8800"
    ],
@@ -101,13 +116,18 @@
    ]
   },
   {
-   "id": "14WE_51",
-   "datei": "14WE_51.PDF",
-   "titel": "14WE 50kW 2xCS5001AW22",
+   "id": "14WE_50KW_2CS5001_22__BP1000_1ug",
+   "datei": "14WE_50KW_2CS5001(22)_BP1000_1ug.pdf",
+   "titel": "14WE 50KW 2CS5001(22) BP1000",
    "loesungen": [
     "1.1.3.6"
    ],
    "hps": false,
+   "verdrahtung": [
+    "14WE_50KW_2CS5001_22__BP1000_1ug_vd1",
+    "14WE_50KW_2CS5001_22__BP1000_1ug_vd2",
+    "14WE_50KW_2CS5001_22__BP1000_1ug_vd3"
+   ],
    "serien": [
     "CS5001"
    ],
@@ -132,6 +152,11 @@
     "2.1.2.7"
    ],
    "hps": true,
+   "verdrahtung": [
+    "16WE_2L_2CS5001AW22_2BP7EM_HPS_vd1",
+    "16WE_2L_2CS5001AW22_2BP7EM_HPS_vd2",
+    "16WE_2L_2CS5001AW22_2BP7EM_HPS_vd3"
+   ],
    "serien": [
     "CS5001"
    ],
@@ -156,6 +181,9 @@
     "1.1.3.7"
    ],
    "hps": false,
+   "verdrahtung": [
+    "16WE_58KW_CS5001_42__BP1000_1ug_vd1"
+   ],
    "serien": [
     "CS5001"
    ],
@@ -173,13 +201,19 @@
    ]
   },
   {
-   "id": "2CS5001",
-   "datei": "2CS5001.PDF",
-   "titel": "12WE 43kW 2xCS5001 22",
+   "id": "2CS5001_22__2BP1000_B500-6M_FF40_1ug_TH3500",
+   "datei": "2CS5001(22)_2BP1000_B500-6M_FF40_1ug_TH3500.pdf",
+   "titel": "2CS5001(22) 2BP1000 B500-6M FF40",
    "loesungen": [
     "1.1.1.5"
    ],
    "hps": false,
+   "verdrahtung": [
+    "2CS5001_22__2BP1000_B500-6M_FF40_1ug_TH3500_vd1",
+    "2CS5001_22__2BP1000_B500-6M_FF40_1ug_TH3500_vd2",
+    "2CS5001_22__2BP1000_B500-6M_FF40_1ug_TH3500_vd3",
+    "2CS5001_22__2BP1000_B500-6M_FF40_1ug_TH3500_vd4"
+   ],
    "serien": [
     "CS5001"
    ],
@@ -197,30 +231,6 @@
    ]
   },
   {
-   "id": "2CS5001_1-1-2-7",
-   "datei": "2CS5001.PDF",
-   "titel": "16 WE 2L 2xCS5001AW22",
-   "loesungen": [
-    "1.1.2.7"
-   ],
-   "hps": false,
-   "serien": [
-    "CS5001"
-   ],
-   "anzahl": [
-    2
-   ],
-   "ww": [
-    "hiu"
-   ],
-   "system": [
-    "mono"
-   ],
-   "gebaeude": [
-    "bestand"
-   ]
-  },
-  {
    "id": "2CS5001_22__B2P1000_B500-6M_FF40_1ug_TH3500",
    "datei": "2CS5001(22)_B2P1000_B500-6M_FF40_1ug_TH3500.pdf",
    "titel": "2CS5001(22) B2P1000 B500-6M FF40",
@@ -228,6 +238,12 @@
     "2.1.1.7"
    ],
    "hps": false,
+   "verdrahtung": [
+    "2CS5001_22__B2P1000_B500-6M_FF40_1ug_TH3500_vd1",
+    "2CS5001_22__B2P1000_B500-6M_FF40_1ug_TH3500_vd2",
+    "2CS5001_22__B2P1000_B500-6M_FF40_1ug_TH3500_vd3",
+    "2CS5001_22__B2P1000_B500-6M_FF40_1ug_TH3500_vd4"
+   ],
    "serien": [
     "CS5001"
    ],
@@ -245,6 +261,35 @@
    ]
   },
   {
+   "id": "2CS5001_2BP_-7EM_Flow7002RS_TH3500",
+   "datei": "2CS5001_2BP...-7EM_Flow7002RS_TH3500.pdf",
+   "titel": "2CS5001 2BP...-7EM Flow7002RS TH3500",
+   "loesungen": [
+    "1.1.2.7"
+   ],
+   "hps": false,
+   "verdrahtung": [
+    "2CS5001_2BP_-7EM_Flow7002RS_TH3500_vd1",
+    "2CS5001_2BP_-7EM_Flow7002RS_TH3500_vd2",
+    "2CS5001_2BP_-7EM_Flow7002RS_TH3500_vd3"
+   ],
+   "serien": [
+    "CS5001"
+   ],
+   "anzahl": [
+    2
+   ],
+   "ww": [
+    "hiu"
+   ],
+   "system": [
+    "mono"
+   ],
+   "gebaeude": [
+    "bestand"
+   ]
+  },
+  {
    "id": "4WE_10kW_CS5800_AWMB_1ug_FBH",
    "datei": "4WE_10kW_CS5800_AWMB_1ug FBH.pdf",
    "titel": "4WE 10kW CS5800 AWMB",
@@ -252,6 +297,9 @@
     "2.1.3.1"
    ],
    "hps": false,
+   "verdrahtung": [
+    "4WE_10kW_CS5800_AWMB_1ug_FBH_vd1"
+   ],
    "serien": [
     "CS5800"
    ],
@@ -276,6 +324,9 @@
     "2.1.2.1"
    ],
    "hps": true,
+   "verdrahtung": [
+    "4WE_2L_CS5800_BP7EM_HPS_vd1"
+   ],
    "serien": [
     "CS5800"
    ],
@@ -301,6 +352,10 @@
     "1.3.3.2"
    ],
    "hps": false,
+   "verdrahtung": [
+    "6721896658_vd1",
+    "6721896658_vd2"
+   ],
    "serien": [
     "CS5800"
    ],
@@ -325,6 +380,11 @@
     "1.1.1.1"
    ],
    "hps": false,
+   "verdrahtung": [
+    "6721896891_vd1",
+    "6721896891_vd2",
+    "6721896891_vd3"
+   ],
    "serien": [
     "CS8800"
    ],
@@ -350,6 +410,10 @@
     "2.1.3.3"
    ],
    "hps": false,
+   "verdrahtung": [
+    "6721896965_vd1",
+    "6721896965_vd2"
+   ],
    "serien": [
     "CS8800"
    ],
@@ -376,6 +440,11 @@
     "1.1.3.5"
    ],
    "hps": false,
+   "verdrahtung": [
+    "6721897001_vd1",
+    "6721897001_vd2",
+    "6721897001_vd3"
+   ],
    "serien": [
     "CS8800"
    ],
@@ -401,6 +470,9 @@
     "2.1.3.2"
    ],
    "hps": false,
+   "verdrahtung": [
+    "6WE_15KW_CS5800_BH120_1ug_Pendel_vd1"
+   ],
    "serien": [
     "CS5800"
    ],
@@ -425,6 +497,9 @@
     "2.1.2.2"
    ],
    "hps": true,
+   "verdrahtung": [
+    "6WE_2L_CS8800_BP7EM_HPS_vd1"
+   ],
    "serien": [
     "CS8800"
    ],
@@ -449,6 +524,9 @@
     "2.1.2.3"
    ],
    "hps": true,
+   "verdrahtung": [
+    "8WE_2L_CS5001_BPE_HPS_vd1"
+   ],
    "serien": [
     "CS5001"
    ],
@@ -473,6 +551,9 @@
     "1.1.3.3"
    ],
    "hps": false,
+   "verdrahtung": [
+    "8WE_30kW_CS5000_22__BP500_1ug_vd1"
+   ],
    "serien": [
     "CS5001"
    ],
@@ -490,229 +571,18 @@
    ]
   },
   {
-   "id": "CC80001",
-   "datei": "CC80001.PDF",
-   "titel": "14WE 50 kW GC7000F75",
-   "loesungen": [
-    "1.2.1.1"
-   ],
-   "hps": false,
-   "serien": [
-    "CS5001"
-   ],
-   "anzahl": [
-    1
-   ],
-   "ww": [
-    "friwa"
-   ],
-   "system": [
-    "bivalent"
-   ],
-   "gebaeude": [
-    "bestand"
-   ]
-  },
-  {
-   "id": "CC80001_1-2-1-2",
-   "datei": "CC80001.PDF",
-   "titel": "14WE 50 kW GC7000WP70",
-   "loesungen": [
-    "1.2.1.2"
-   ],
-   "hps": false,
-   "serien": [
-    "CS5001"
-   ],
-   "anzahl": [
-    1
-   ],
-   "ww": [
-    "friwa"
-   ],
-   "system": [
-    "bivalent"
-   ],
-   "gebaeude": [
-    "bestand"
-   ]
-  },
-  {
-   "id": "CC80001_1-2-1-3",
-   "datei": "CC80001.PDF",
-   "titel": "16WE 58 kW GC7000F75",
-   "loesungen": [
-    "1.2.1.3"
-   ],
-   "hps": false,
-   "serien": [
-    "CS5001"
-   ],
-   "anzahl": [
-    1
-   ],
-   "ww": [
-    "friwa"
-   ],
-   "system": [
-    "bivalent"
-   ],
-   "gebaeude": [
-    "bestand"
-   ]
-  },
-  {
-   "id": "CC80001_1-2-1-4",
-   "datei": "CC80001.PDF",
-   "titel": "16WE 58 kW GC7000WP70",
-   "loesungen": [
-    "1.2.1.4"
-   ],
-   "hps": false,
-   "serien": [
-    "CS5001"
-   ],
-   "anzahl": [
-    1
-   ],
-   "ww": [
-    "friwa"
-   ],
-   "system": [
-    "bivalent"
-   ],
-   "gebaeude": [
-    "bestand"
-   ]
-  },
-  {
-   "id": "CC80001_1-2-1-5",
-   "datei": "CC80001.PDF",
-   "titel": "18WE 65KW GC7000F75",
-   "loesungen": [
-    "1.2.1.5"
-   ],
-   "hps": false,
-   "serien": [
-    "CS5001"
-   ],
-   "anzahl": [
-    1
-   ],
-   "ww": [
-    "friwa"
-   ],
-   "system": [
-    "bivalent"
-   ],
-   "gebaeude": [
-    "bestand"
-   ]
-  },
-  {
-   "id": "CC80001_1-2-2-1",
-   "datei": "CC80001.PDF",
-   "titel": "10WE 40 kW GC9800iWH",
-   "loesungen": [
-    "1.2.2.1"
-   ],
-   "hps": false,
-   "serien": [
-    "CS5001"
-   ],
-   "anzahl": [
-    1
-   ],
-   "ww": [
-    "hiu"
-   ],
-   "system": [
-    "bivalent"
-   ],
-   "gebaeude": [
-    "bestand"
-   ]
-  },
-  {
-   "id": "CC80001_1-2-2-2",
-   "datei": "CC80001.PDF",
-   "titel": "14WE 50 kW GC9800iWH",
-   "loesungen": [
-    "1.2.2.2"
-   ],
-   "hps": false,
-   "serien": [
-    "CS5001"
-   ],
-   "anzahl": [
-    1
-   ],
-   "ww": [
-    "hiu"
-   ],
-   "system": [
-    "bivalent"
-   ],
-   "gebaeude": [
-    "bestand"
-   ]
-  },
-  {
-   "id": "CC80001_1-2-2-3",
-   "datei": "CC80001.PDF",
-   "titel": "16WE 58 kW GC7000F",
-   "loesungen": [
-    "1.2.2.3"
-   ],
-   "hps": false,
-   "serien": [
-    "CS5001"
-   ],
-   "anzahl": [
-    1
-   ],
-   "ww": [
-    "hiu"
-   ],
-   "system": [
-    "bivalent"
-   ],
-   "gebaeude": [
-    "bestand"
-   ]
-  },
-  {
-   "id": "CC80001_1-2-2-4",
-   "datei": "CC80001.PDF",
-   "titel": "16WE 58 kW GC7000WP",
-   "loesungen": [
-    "1.2.2.4"
-   ],
-   "hps": false,
-   "serien": [
-    "CS5001"
-   ],
-   "anzahl": [
-    1
-   ],
-   "ww": [
-    "hiu"
-   ],
-   "system": [
-    "bivalent"
-   ],
-   "gebaeude": [
-    "bestand"
-   ]
-  },
-  {
-   "id": "CC80001_1-2-3-1",
-   "datei": "CC80001.PDF",
-   "titel": "12WE 44kW GC9800iWH",
+   "id": "CC8000_G9800iWH_CS5001_BP_1ug",
+   "datei": "CC8000_G9800iWH_CS5001_BP_1ug.pdf",
+   "titel": "CC8000 G9800iWH CS5001 BP",
    "loesungen": [
     "1.2.3.1"
    ],
    "hps": false,
+   "verdrahtung": [
+    "CC8000_G9800iWH_CS5001_BP_1ug_vd1",
+    "CC8000_G9800iWH_CS5001_BP_1ug_vd2",
+    "CC8000_G9800iWH_CS5001_BP_1ug_vd3"
+   ],
    "serien": [
     "CS5001"
    ],
@@ -730,13 +600,18 @@
    ]
   },
   {
-   "id": "CC80001_1-2-3-2",
-   "datei": "CC80001.PDF",
-   "titel": "14 WE 50kW GC9800iWH",
+   "id": "CC8000_G9800iWH_CS5001_BP_1ug_1-2-3-2",
+   "datei": "CC8000_G9800iWH_CS5001_BP_1ug.pdf",
+   "titel": "CC8000 G9800iWH CS5001 BP",
    "loesungen": [
     "1.2.3.2"
    ],
    "hps": false,
+   "verdrahtung": [
+    "CC8000_G9800iWH_CS5001_BP_1ug_1-2-3-2_vd1",
+    "CC8000_G9800iWH_CS5001_BP_1ug_1-2-3-2_vd2",
+    "CC8000_G9800iWH_CS5001_BP_1ug_1-2-3-2_vd3"
+   ],
    "serien": [
     "CS5001"
    ],
@@ -754,13 +629,133 @@
    ]
   },
   {
-   "id": "CC80001_1-2-3-3",
-   "datei": "CC80001.PDF",
-   "titel": "16WE 58kW GC7000F",
+   "id": "CC8000_GC7000F_1xCS5001_2xBP_Flow",
+   "datei": "CC8000_GC7000F_1xCS5001_2xBP_Flow.pdf",
+   "titel": "CC8000 GC7000F 1xCS5001 2xBP Flow",
+   "loesungen": [
+    "1.2.2.3"
+   ],
+   "hps": false,
+   "verdrahtung": [
+    "CC8000_GC7000F_1xCS5001_2xBP_Flow_vd1",
+    "CC8000_GC7000F_1xCS5001_2xBP_Flow_vd2"
+   ],
+   "serien": [
+    "CS5001"
+   ],
+   "anzahl": [
+    1
+   ],
+   "ww": [
+    "hiu"
+   ],
+   "system": [
+    "bivalent"
+   ],
+   "gebaeude": [
+    "bestand"
+   ]
+  },
+  {
+   "id": "CC8000_GC7000F_CS5001_2SCI-3_FF40_1ug_Loadplus_Hit",
+   "datei": "CC8000_GC7000F_CS5001_2SCI-3_FF40_1ug_Loadplus_Hit.pdf",
+   "titel": "CC8000 GC7000F CS5001 2SCI-3 FF40",
+   "loesungen": [
+    "1.2.1.3"
+   ],
+   "hps": false,
+   "verdrahtung": [
+    "CC8000_GC7000F_CS5001_2SCI-3_FF40_1ug_Loadplus_Hit_vd1",
+    "CC8000_GC7000F_CS5001_2SCI-3_FF40_1ug_Loadplus_Hit_vd2",
+    "CC8000_GC7000F_CS5001_2SCI-3_FF40_1ug_Loadplus_Hit_vd3"
+   ],
+   "serien": [
+    "CS5001"
+   ],
+   "anzahl": [
+    1
+   ],
+   "ww": [
+    "friwa"
+   ],
+   "system": [
+    "bivalent"
+   ],
+   "gebaeude": [
+    "bestand"
+   ]
+  },
+  {
+   "id": "CC8000_GC7000F_CS5001_2SCI-3_FF54_1ug_Loadplus_Hit",
+   "datei": "CC8000_GC7000F_CS5001_2SCI-3_FF54_1ug_Loadplus_Hit.pdf",
+   "titel": "CC8000 GC7000F CS5001 2SCI-3 FF54",
+   "loesungen": [
+    "1.2.1.5"
+   ],
+   "hps": false,
+   "verdrahtung": [
+    "CC8000_GC7000F_CS5001_2SCI-3_FF54_1ug_Loadplus_Hit_vd1",
+    "CC8000_GC7000F_CS5001_2SCI-3_FF54_1ug_Loadplus_Hit_vd2",
+    "CC8000_GC7000F_CS5001_2SCI-3_FF54_1ug_Loadplus_Hit_vd3"
+   ],
+   "serien": [
+    "CS5001"
+   ],
+   "anzahl": [
+    1
+   ],
+   "ww": [
+    "friwa"
+   ],
+   "system": [
+    "bivalent"
+   ],
+   "gebaeude": [
+    "bestand"
+   ]
+  },
+  {
+   "id": "CC8000_GC7000F_CS5001_BH-6ERZ_BP_FF40_1ug_Loadplus_Hit",
+   "datei": "CC8000_GC7000F_CS5001_BH-6ERZ_BP_FF40_1ug_Loadplus_Hit.pdf",
+   "titel": "CC8000 GC7000F CS5001 BH-6ERZ BP FF40",
+   "loesungen": [
+    "1.2.1.1"
+   ],
+   "hps": false,
+   "verdrahtung": [
+    "CC8000_GC7000F_CS5001_BH-6ERZ_BP_FF40_1ug_Loadplus_Hit_vd1",
+    "CC8000_GC7000F_CS5001_BH-6ERZ_BP_FF40_1ug_Loadplus_Hit_vd2",
+    "CC8000_GC7000F_CS5001_BH-6ERZ_BP_FF40_1ug_Loadplus_Hit_vd3"
+   ],
+   "serien": [
+    "CS5001"
+   ],
+   "anzahl": [
+    1
+   ],
+   "ww": [
+    "friwa"
+   ],
+   "system": [
+    "bivalent"
+   ],
+   "gebaeude": [
+    "bestand"
+   ]
+  },
+  {
+   "id": "CC8000_GC7000F_CS5001_BP_1ug",
+   "datei": "CC8000_GC7000F_CS5001_BP_1ug.pdf",
+   "titel": "CC8000 GC7000F CS5001 BP",
    "loesungen": [
     "1.2.3.3"
    ],
    "hps": false,
+   "verdrahtung": [
+    "CC8000_GC7000F_CS5001_BP_1ug_vd1",
+    "CC8000_GC7000F_CS5001_BP_1ug_vd2",
+    "CC8000_GC7000F_CS5001_BP_1ug_vd3"
+   ],
    "serien": [
     "CS5001"
    ],
@@ -778,13 +773,104 @@
    ]
   },
   {
-   "id": "CC80001_1-2-3-4",
-   "datei": "CC80001.PDF",
-   "titel": "16WE 58kW GC7000WP",
+   "id": "CC8000_GC7000WP_CS5001_2SCI-3_FF40_1ug_Loadplus_Hit",
+   "datei": "CC8000_GC7000WP_CS5001_2SCI-3_FF40_1ug_Loadplus_Hit.pdf",
+   "titel": "CC8000 GC7000WP CS5001 2SCI-3 FF40",
+   "loesungen": [
+    "1.2.1.4"
+   ],
+   "hps": false,
+   "verdrahtung": [
+    "CC8000_GC7000WP_CS5001_2SCI-3_FF40_1ug_Loadplus_Hit_vd1",
+    "CC8000_GC7000WP_CS5001_2SCI-3_FF40_1ug_Loadplus_Hit_vd2",
+    "CC8000_GC7000WP_CS5001_2SCI-3_FF40_1ug_Loadplus_Hit_vd3"
+   ],
+   "serien": [
+    "CS5001"
+   ],
+   "anzahl": [
+    1
+   ],
+   "ww": [
+    "friwa"
+   ],
+   "system": [
+    "bivalent"
+   ],
+   "gebaeude": [
+    "bestand"
+   ]
+  },
+  {
+   "id": "CC8000_GC7000WP_CS5001_2xBP_Flow7002",
+   "datei": "CC8000_GC7000WP_CS5001_2xBP_Flow7002.pdf",
+   "titel": "CC8000 GC7000WP CS5001 2xBP Flow7002",
+   "loesungen": [
+    "1.2.2.4"
+   ],
+   "hps": false,
+   "verdrahtung": [
+    "CC8000_GC7000WP_CS5001_2xBP_Flow7002_vd1",
+    "CC8000_GC7000WP_CS5001_2xBP_Flow7002_vd2"
+   ],
+   "serien": [
+    "CS5001"
+   ],
+   "anzahl": [
+    1
+   ],
+   "ww": [
+    "hiu"
+   ],
+   "system": [
+    "bivalent"
+   ],
+   "gebaeude": [
+    "bestand"
+   ]
+  },
+  {
+   "id": "CC8000_GC7000WP_CS5001_BH-6ERZ_BP_FF40_1ug_Loadplus_Hit",
+   "datei": "CC8000_GC7000WP_CS5001_BH-6ERZ_BP_FF40_1ug_Loadplus_Hit.pdf",
+   "titel": "CC8000 GC7000WP CS5001 BH-6ERZ BP FF40",
+   "loesungen": [
+    "1.2.1.2"
+   ],
+   "hps": false,
+   "verdrahtung": [
+    "CC8000_GC7000WP_CS5001_BH-6ERZ_BP_FF40_1ug_Loadplus_Hit_vd1",
+    "CC8000_GC7000WP_CS5001_BH-6ERZ_BP_FF40_1ug_Loadplus_Hit_vd2",
+    "CC8000_GC7000WP_CS5001_BH-6ERZ_BP_FF40_1ug_Loadplus_Hit_vd3"
+   ],
+   "serien": [
+    "CS5001"
+   ],
+   "anzahl": [
+    1
+   ],
+   "ww": [
+    "friwa"
+   ],
+   "system": [
+    "bivalent"
+   ],
+   "gebaeude": [
+    "bestand"
+   ]
+  },
+  {
+   "id": "CC8000_GC7000WP_CS5001_BP_1ug",
+   "datei": "CC8000_GC7000WP_CS5001_BP_1ug.pdf",
+   "titel": "CC8000 GC7000WP CS5001 BP",
    "loesungen": [
     "1.2.3.4"
    ],
    "hps": false,
+   "verdrahtung": [
+    "CC8000_GC7000WP_CS5001_BP_1ug_vd1",
+    "CC8000_GC7000WP_CS5001_BP_1ug_vd2",
+    "CC8000_GC7000WP_CS5001_BP_1ug_vd3"
+   ],
    "serien": [
     "CS5001"
    ],
@@ -802,13 +888,73 @@
    ]
   },
   {
-   "id": "CS50011",
-   "datei": "CS50011.PDF",
-   "titel": "8WE 29kW CS5001 22",
+   "id": "CC8000_GC9800_1xCS5001_2xBP_Flow",
+   "datei": "CC8000_GC9800_1xCS5001_2xBP_Flow.pdf",
+   "titel": "CC8000 GC9800 1xCS5001 2xBP Flow",
+   "loesungen": [
+    "1.2.2.1"
+   ],
+   "hps": false,
+   "verdrahtung": [
+    "CC8000_GC9800_1xCS5001_2xBP_Flow_vd1",
+    "CC8000_GC9800_1xCS5001_2xBP_Flow_vd2"
+   ],
+   "serien": [
+    "CS5001"
+   ],
+   "anzahl": [
+    1
+   ],
+   "ww": [
+    "hiu"
+   ],
+   "system": [
+    "bivalent"
+   ],
+   "gebaeude": [
+    "bestand"
+   ]
+  },
+  {
+   "id": "CC8000_GC9800_1xCS5001_2xBP_Flow_1-2-2-2",
+   "datei": "CC8000_GC9800_1xCS5001_2xBP_Flow.pdf",
+   "titel": "CC8000 GC9800 1xCS5001 2xBP Flow",
+   "loesungen": [
+    "1.2.2.2"
+   ],
+   "hps": false,
+   "verdrahtung": [
+    "CC8000_GC9800_1xCS5001_2xBP_Flow_1-2-2-2_vd1",
+    "CC8000_GC9800_1xCS5001_2xBP_Flow_1-2-2-2_vd2"
+   ],
+   "serien": [
+    "CS5001"
+   ],
+   "anzahl": [
+    1
+   ],
+   "ww": [
+    "hiu"
+   ],
+   "system": [
+    "bivalent"
+   ],
+   "gebaeude": [
+    "bestand"
+   ]
+  },
+  {
+   "id": "CS5001AW22_BPE_FF27_TH3500_BP7ERZ_1ug_",
+   "datei": "CS5001AW22_BPE_FF27_TH3500_BP7ERZ_1ug_.pdf",
+   "titel": "CS5001AW22 BPE FF27 TH3500 BP7ERZ",
    "loesungen": [
     "1.1.1.3"
    ],
    "hps": false,
+   "verdrahtung": [
+    "CS5001AW22_BPE_FF27_TH3500_BP7ERZ_1ug__vd1",
+    "CS5001AW22_BPE_FF27_TH3500_BP7ERZ_1ug__vd2"
+   ],
    "serien": [
     "CS5001"
    ],
@@ -826,37 +972,17 @@
    ]
   },
   {
-   "id": "CS50011_1-1-1-7",
-   "datei": "CS50011.PDF",
-   "titel": "14WE 50kW CS5001 42",
-   "loesungen": [
-    "1.1.1.7"
-   ],
-   "hps": false,
-   "serien": [
-    "CS5001"
-   ],
-   "anzahl": [
-    1
-   ],
-   "ww": [
-    "friwa"
-   ],
-   "system": [
-    "mono"
-   ],
-   "gebaeude": [
-    "bestand"
-   ]
-  },
-  {
-   "id": "CS50011_1-1-2-3",
-   "datei": "CS50011.PDF",
-   "titel": "8 WE 2L CS5001AW22",
+   "id": "CS5001AW22_BP_-E_Flow7002RS_TH3500",
+   "datei": "CS5001AW22_BP...-E_Flow7002RS_TH3500.pdf",
+   "titel": "CS5001AW22 BP...-E Flow7002RS TH3500",
    "loesungen": [
     "1.1.2.3"
    ],
    "hps": false,
+   "verdrahtung": [
+    "CS5001AW22_BP_-E_Flow7002RS_TH3500_vd1",
+    "CS5001AW22_BP_-E_Flow7002RS_TH3500_vd2"
+   ],
    "serien": [
     "CS5001"
    ],
@@ -874,13 +1000,17 @@
    ]
   },
   {
-   "id": "CS50011_1-1-2-6",
-   "datei": "CS50011.PDF",
-   "titel": "14 WE 2L CS5001AW42",
+   "id": "CS5001_2BP_-7EM_Flow7002RS_TH3500",
+   "datei": "CS5001_2BP...-7EM_Flow7002RS_TH3500.pdf",
+   "titel": "CS5001 2BP...-7EM Flow7002RS TH3500",
    "loesungen": [
     "1.1.2.6"
    ],
    "hps": false,
+   "verdrahtung": [
+    "CS5001_2BP_-7EM_Flow7002RS_TH3500_vd1",
+    "CS5001_2BP_-7EM_Flow7002RS_TH3500_vd2"
+   ],
    "serien": [
     "CS5001"
    ],
@@ -889,6 +1019,34 @@
    ],
    "ww": [
     "hiu"
+   ],
+   "system": [
+    "mono"
+   ],
+   "gebaeude": [
+    "bestand"
+   ]
+  },
+  {
+   "id": "CS5001_42__2BPE_B6M_1ug_TH3500_FF40",
+   "datei": "CS5001(42)_2BPE_B6M_1ug_TH3500_FF40.pdf",
+   "titel": "CS5001(42) 2BPE B6M",
+   "loesungen": [
+    "1.1.1.7"
+   ],
+   "hps": false,
+   "verdrahtung": [
+    "CS5001_42__2BPE_B6M_1ug_TH3500_FF40_vd1",
+    "CS5001_42__2BPE_B6M_1ug_TH3500_FF40_vd2"
+   ],
+   "serien": [
+    "CS5001"
+   ],
+   "anzahl": [
+    1
+   ],
+   "ww": [
+    "friwa"
    ],
    "system": [
     "mono"
@@ -905,6 +1063,10 @@
     "2.1.1.3"
    ],
    "hps": false,
+   "verdrahtung": [
+    "CS5001_BPE_BP750ERZ_FF27_TH3500_1ug_vd1",
+    "CS5001_BPE_BP750ERZ_FF27_TH3500_1ug_vd2"
+   ],
    "serien": [
     "CS5001"
    ],
@@ -922,13 +1084,17 @@
    ]
   },
   {
-   "id": "CS58001",
-   "datei": "CS58001.PDF",
-   "titel": "4WE 15kW CS5800AW 10ORT",
+   "id": "CS5800_AWMB_BH-5_BP-7ERZ_FF27_1ug_TH3500",
+   "datei": "CS5800_AWMB_BH-5_BP-7ERZ_FF27_1ug_TH3500.pdf",
+   "titel": "CS5800 AWMB BH-5 BP-7ERZ FF27",
    "loesungen": [
     "2.1.1.1"
    ],
    "hps": false,
+   "verdrahtung": [
+    "CS5800_AWMB_BH-5_BP-7ERZ_FF27_1ug_TH3500_vd1",
+    "CS5800_AWMB_BH-5_BP-7ERZ_FF27_1ug_TH3500_vd2"
+   ],
    "serien": [
     "CS5800"
    ],
@@ -946,37 +1112,17 @@
    ]
   },
   {
-   "id": "CS88001",
-   "datei": "CS88001.PDF",
-   "titel": "4 WE 2L CS8800iAW15",
-   "loesungen": [
-    "1.1.2.1"
-   ],
-   "hps": false,
-   "serien": [
-    "CS8800"
-   ],
-   "anzahl": [
-    1
-   ],
-   "ww": [
-    "hiu"
-   ],
-   "system": [
-    "mono"
-   ],
-   "gebaeude": [
-    "bestand"
-   ]
-  },
-  {
-   "id": "CS88001_2-1-1-2",
-   "datei": "CS88001.PDF",
-   "titel": "6WE 15kW CS8800AW 15ORT",
+   "id": "CS8800_AWE_BH-5_BP-7ERZ_FF27_1ug_TH3500",
+   "datei": "CS8800_AWE_BH-5_BP-7ERZ_FF27_1ug_TH3500.pdf",
+   "titel": "CS8800 AWE BH-5 BP-7ERZ FF27",
    "loesungen": [
     "2.1.1.2"
    ],
    "hps": false,
+   "verdrahtung": [
+    "CS8800_AWE_BH-5_BP-7ERZ_FF27_1ug_TH3500_vd1",
+    "CS8800_AWE_BH-5_BP-7ERZ_FF27_1ug_TH3500_vd2"
+   ],
    "serien": [
     "CS8800"
    ],
@@ -1001,6 +1147,9 @@
     "1.1.4.1"
    ],
    "hps": false,
+   "verdrahtung": [
+    "CS8800_AWMB_WPS_1ug_vd1"
+   ],
    "serien": [
     "CS8800"
    ],
@@ -1018,14 +1167,46 @@
    ]
   },
   {
-   "id": "GC98001",
-   "datei": "GC98001.PDF",
-   "titel": "6WE 22KW GC9800iW MH200 CS6800",
+   "id": "CS8800_BP_-7EM_Flow7002RS_TH3500",
+   "datei": "CS8800_BP...-7EM_Flow7002RS_TH3500.pdf",
+   "titel": "CS8800 BP...-7EM Flow7002RS TH3500",
+   "loesungen": [
+    "1.1.2.1"
+   ],
+   "hps": false,
+   "verdrahtung": [
+    "CS8800_BP_-7EM_Flow7002RS_TH3500_vd1",
+    "CS8800_BP_-7EM_Flow7002RS_TH3500_vd2"
+   ],
+   "serien": [
+    "CS8800"
+   ],
+   "anzahl": [
+    1
+   ],
+   "ww": [
+    "hiu"
+   ],
+   "system": [
+    "mono"
+   ],
+   "gebaeude": [
+    "bestand"
+   ]
+  },
+  {
+   "id": "GC9800W_H_MH200-1_BP-7EMR_FF_1g",
+   "datei": "GC9800W...H_MH200-1_BP-7EMR_FF_1g.pdf",
+   "titel": "GC9800W...H MH200-1 BP-7EMR FF",
    "loesungen": [
     "1.3.1.1",
     "1.3.1.2"
    ],
    "hps": false,
+   "verdrahtung": [
+    "GC9800W_H_MH200-1_BP-7EMR_FF_1g_vd1",
+    "GC9800W_H_MH200-1_BP-7EMR_FF_1g_vd2"
+   ],
    "serien": [
     "CS5800"
    ],
@@ -1043,13 +1224,17 @@
    ]
   },
   {
-   "id": "GC98001_1-3-2-1",
-   "datei": "GC98001.PDF",
-   "titel": "6WE 25 kW GC9800iWA",
+   "id": "GC9800iWA_CS6800_2xBP_7EM_Flow7002RS",
+   "datei": "GC9800iWA_CS6800_2xBP...7EM_Flow7002RS.pdf",
+   "titel": "GC9800iWA CS6800 2xBP...7EM Flow7002RS",
    "loesungen": [
     "1.3.2.1"
    ],
    "hps": false,
+   "verdrahtung": [
+    "GC9800iWA_CS6800_2xBP_7EM_Flow7002RS_vd1",
+    "GC9800iWA_CS6800_2xBP_7EM_Flow7002RS_vd2"
+   ],
    "serien": [
     "CS5800"
    ],
@@ -1067,13 +1252,17 @@
    ]
   },
   {
-   "id": "GC98001_1-3-2-2",
-   "datei": "GC98001.PDF",
-   "titel": "8WE 32 kW GC9800iWA",
+   "id": "GC9800iWA_CS6800_2xBP_Flow7002RS",
+   "datei": "GC9800iWA_CS6800_2xBP_Flow7002RS.pdf",
+   "titel": "GC9800iWA CS6800 2xBP Flow7002RS",
    "loesungen": [
     "1.3.2.2"
    ],
    "hps": false,
+   "verdrahtung": [
+    "GC9800iWA_CS6800_2xBP_Flow7002RS_vd1",
+    "GC9800iWA_CS6800_2xBP_Flow7002RS_vd2"
+   ],
    "serien": [
     "CS5800"
    ],
@@ -1091,86 +1280,18 @@
    ]
   },
   {
-   "id": "HPC8001",
-   "datei": "HPC8001.PDF",
-   "titel": "6WE 22kW HPC800iC 2xCS8800AW11",
-   "loesungen": [
-    "1.1.1.2"
-   ],
-   "hps": false,
-   "serien": [
-    "CS8800"
-   ],
-   "anzahl": [
-    2
-   ],
-   "ww": [
-    "friwa"
-   ],
-   "system": [
-    "mono"
-   ],
-   "gebaeude": [
-    "bestand"
-   ]
-  },
-  {
-   "id": "HPC8001_1-1-1-4",
-   "datei": "HPC8001.PDF",
-   "titel": "10WE 36kW HPC800iC 2xCS8880AW15",
-   "loesungen": [
-    "1.1.1.4"
-   ],
-   "hps": false,
-   "serien": [
-    "CS8800"
-   ],
-   "anzahl": [
-    2
-   ],
-   "ww": [
-    "friwa"
-   ],
-   "system": [
-    "mono"
-   ],
-   "gebaeude": [
-    "bestand"
-   ]
-  },
-  {
-   "id": "HPC8001_1-1-1-6",
-   "datei": "HPC8001.PDF",
-   "titel": "12WE 43kW HPC800iC 3xCS8880AW15",
-   "loesungen": [
-    "1.1.1.6"
-   ],
-   "hps": false,
-   "serien": [
-    "CS8800"
-   ],
-   "anzahl": [
-    3
-   ],
-   "ww": [
-    "friwa"
-   ],
-   "system": [
-    "mono"
-   ],
-   "gebaeude": [
-    "bestand"
-   ]
-  },
-  {
-   "id": "HPC8001_1-1-3-2",
-   "datei": "HPC8001.PDF",
-   "titel": "6WE 22kW HPC800iC 2xCS8800AW11",
+   "id": "HPC800iC_2CS8800_BP500-7EM_1ug",
+   "datei": "HPC800iC_2CS8800_BP500-7EM_1ug.pdf",
+   "titel": "HPC800iC 2CS8800 BP500-7EM",
    "loesungen": [
     "1.1.3.2",
     "1.1.3.4"
    ],
    "hps": false,
+   "verdrahtung": [
+    "HPC800iC_2CS8800_BP500-7EM_1ug_vd1",
+    "HPC800iC_2CS8800_BP500-7EM_1ug_vd2"
+   ],
    "serien": [
     "CS8800"
    ],
@@ -1179,78 +1300,6 @@
    ],
    "ww": [
     "dle"
-   ],
-   "system": [
-    "mono"
-   ],
-   "gebaeude": [
-    "bestand"
-   ]
-  },
-  {
-   "id": "HPC8001_1-1-3-5",
-   "datei": "HPC8001.PDF",
-   "titel": "12WE 44kW HPC800iC 3xCS8800AW13",
-   "loesungen": [
-    "1.1.3.5"
-   ],
-   "hps": false,
-   "serien": [
-    "CS8800"
-   ],
-   "anzahl": [
-    3
-   ],
-   "ww": [
-    "dle"
-   ],
-   "system": [
-    "mono"
-   ],
-   "gebaeude": [
-    "bestand"
-   ]
-  },
-  {
-   "id": "HPC8002",
-   "datei": "HPC8002.PDF",
-   "titel": "10WE 36kW HPC800iC 2xCS8880AW15",
-   "loesungen": [
-    "1.1.1.4"
-   ],
-   "hps": false,
-   "serien": [
-    "CS8800"
-   ],
-   "anzahl": [
-    2
-   ],
-   "ww": [
-    "friwa"
-   ],
-   "system": [
-    "mono"
-   ],
-   "gebaeude": [
-    "bestand"
-   ]
-  },
-  {
-   "id": "HPC8002_1-1-1-6",
-   "datei": "HPC8002.PDF",
-   "titel": "12WE 43kW HPC800iC 3xCS8880AW15",
-   "loesungen": [
-    "1.1.1.6"
-   ],
-   "hps": false,
-   "serien": [
-    "CS8800"
-   ],
-   "anzahl": [
-    3
-   ],
-   "ww": [
-    "friwa"
    ],
    "system": [
     "mono"
@@ -1268,6 +1317,11 @@
     "2.1.1.5"
    ],
    "hps": false,
+   "verdrahtung": [
+    "HPC800iC_2CS8800_BP500-7EM_FF40_1ug_vd1",
+    "HPC800iC_2CS8800_BP500-7EM_FF40_1ug_vd2",
+    "HPC800iC_2CS8800_BP500-7EM_FF40_1ug_vd3"
+   ],
    "serien": [
     "CS8800"
    ],
@@ -1285,6 +1339,95 @@
    ]
   },
   {
+   "id": "HPC800iC_2CS8800_BP_-7EM_FF27_1ug",
+   "datei": "HPC800iC_2CS8800_BP...-7EM_FF27_1ug.pdf",
+   "titel": "HPC800iC 2CS8800 BP...-7EM FF27",
+   "loesungen": [
+    "1.1.1.2"
+   ],
+   "hps": false,
+   "verdrahtung": [
+    "HPC800iC_2CS8800_BP_-7EM_FF27_1ug_vd1",
+    "HPC800iC_2CS8800_BP_-7EM_FF27_1ug_vd2",
+    "HPC800iC_2CS8800_BP_-7EM_FF27_1ug_vd3"
+   ],
+   "serien": [
+    "CS8800"
+   ],
+   "anzahl": [
+    2
+   ],
+   "ww": [
+    "friwa"
+   ],
+   "system": [
+    "mono"
+   ],
+   "gebaeude": [
+    "bestand"
+   ]
+  },
+  {
+   "id": "HPC800iC_2CS8800_BP_-7EM_FF40_1ug",
+   "datei": "HPC800iC_2CS8800_BP...-7EM_FF40_1ug.pdf",
+   "titel": "HPC800iC 2CS8800 BP...-7EM FF40",
+   "loesungen": [
+    "1.1.1.4"
+   ],
+   "hps": false,
+   "verdrahtung": [
+    "HPC800iC_2CS8800_BP_-7EM_FF40_1ug_vd1",
+    "HPC800iC_2CS8800_BP_-7EM_FF40_1ug_vd2",
+    "HPC800iC_2CS8800_BP_-7EM_FF40_1ug_vd3"
+   ],
+   "serien": [
+    "CS8800"
+   ],
+   "anzahl": [
+    2
+   ],
+   "ww": [
+    "friwa"
+   ],
+   "system": [
+    "mono"
+   ],
+   "gebaeude": [
+    "bestand"
+   ]
+  },
+  {
+   "id": "HPC800iC_2CS8800_BP_-7EM_FF40_1ug_1g",
+   "datei": "HPC800iC_2CS8800_BP...-7EM_FF40_1ug_1g.pdf",
+   "titel": "HPC800iC 2CS8800 BP...-7EM FF40",
+   "loesungen": [
+    "1.1.1.4",
+    "1.1.3.4"
+   ],
+   "hps": false,
+   "verdrahtung": [
+    "HPC800iC_2CS8800_BP_-7EM_FF40_1ug_1g_vd1",
+    "HPC800iC_2CS8800_BP_-7EM_FF40_1ug_1g_vd2",
+    "HPC800iC_2CS8800_BP_-7EM_FF40_1ug_1g_vd3"
+   ],
+   "serien": [
+    "CS8800"
+   ],
+   "anzahl": [
+    2
+   ],
+   "ww": [
+    "dle",
+    "friwa"
+   ],
+   "system": [
+    "mono"
+   ],
+   "gebaeude": [
+    "bestand"
+   ]
+  },
+  {
    "id": "HPC800iC_2CS8800_BP_-7EM_Flow7002RS_TH3500",
    "datei": "HPC800iC_2CS8800_BP...-7EM_Flow7002RS_TH3500.pdf",
    "titel": "HPC800iC 2CS8800 BP...-7EM Flow7002RS TH3500",
@@ -1292,6 +1435,10 @@
     "1.1.2.2"
    ],
    "hps": false,
+   "verdrahtung": [
+    "HPC800iC_2CS8800_BP_-7EM_Flow7002RS_TH3500_vd1",
+    "HPC800iC_2CS8800_BP_-7EM_Flow7002RS_TH3500_vd2"
+   ],
    "serien": [
     "CS8800"
    ],
@@ -1316,6 +1463,10 @@
     "1.1.2.4"
    ],
    "hps": false,
+   "verdrahtung": [
+    "HPC800iC_2CS8800_BP_-E_Flow7002RS_TH3500_vd1",
+    "HPC800iC_2CS8800_BP_-E_Flow7002RS_TH3500_vd2"
+   ],
    "serien": [
     "CS8800"
    ],
@@ -1337,9 +1488,43 @@
    "datei": "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug.pdf",
    "titel": "HPC800iC 3CS8800 2BP500-7EM FF40",
    "loesungen": [
+    "1.1.1.6"
+   ],
+   "hps": false,
+   "verdrahtung": [
+    "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_vd1",
+    "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_vd2",
+    "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_vd3"
+   ],
+   "serien": [
+    "CS8800"
+   ],
+   "anzahl": [
+    3
+   ],
+   "ww": [
+    "friwa"
+   ],
+   "system": [
+    "mono"
+   ],
+   "gebaeude": [
+    "bestand"
+   ]
+  },
+  {
+   "id": "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_2-1-1-6",
+   "datei": "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug.pdf",
+   "titel": "HPC800iC 3CS8800 2BP500-7EM FF40",
+   "loesungen": [
     "2.1.1.6"
    ],
    "hps": false,
+   "verdrahtung": [
+    "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_2-1-1-6_vd1",
+    "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_2-1-1-6_vd2",
+    "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_2-1-1-6_vd3"
+   ],
    "serien": [
     "CS8800"
    ],
@@ -1357,13 +1542,47 @@
    ]
   },
   {
-   "id": "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_au_U00dfen",
-   "datei": "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_au#U00dfen.pdf",
+   "id": "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_außen",
+   "datei": "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_außen.pdf",
+   "titel": "HPC800iC 3CS8800 2BP500-7EM FF40",
+   "loesungen": [
+    "1.1.1.6"
+   ],
+   "hps": false,
+   "verdrahtung": [
+    "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_außen_vd1",
+    "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_außen_vd2",
+    "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_außen_vd3"
+   ],
+   "serien": [
+    "CS8800"
+   ],
+   "anzahl": [
+    3
+   ],
+   "ww": [
+    "friwa"
+   ],
+   "system": [
+    "mono"
+   ],
+   "gebaeude": [
+    "bestand"
+   ]
+  },
+  {
+   "id": "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_außen_2-1-1-6",
+   "datei": "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_außen.pdf",
    "titel": "HPC800iC 3CS8800 2BP500-7EM FF40",
    "loesungen": [
     "2.1.1.6"
    ],
    "hps": false,
+   "verdrahtung": [
+    "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_außen_2-1-1-6_vd1",
+    "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_außen_2-1-1-6_vd2",
+    "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_außen_2-1-1-6_vd3"
+   ],
    "serien": [
     "CS8800"
    ],
@@ -1378,6 +1597,34 @@
    ],
    "gebaeude": [
     "neubau"
+   ]
+  },
+  {
+   "id": "HPC800iC_3CS8800_BP500-7EM_1ug_außen",
+   "datei": "HPC800iC_3CS8800_BP500-7EM_1ug_außen.pdf",
+   "titel": "HPC800iC 3CS8800 BP500-7EM",
+   "loesungen": [
+    "1.1.3.5"
+   ],
+   "hps": false,
+   "verdrahtung": [
+    "HPC800iC_3CS8800_BP500-7EM_1ug_außen_vd1",
+    "HPC800iC_3CS8800_BP500-7EM_1ug_außen_vd2"
+   ],
+   "serien": [
+    "CS8800"
+   ],
+   "anzahl": [
+    3
+   ],
+   "ww": [
+    "dle"
+   ],
+   "system": [
+    "mono"
+   ],
+   "gebaeude": [
+    "bestand"
    ]
   },
   {
@@ -1388,6 +1635,10 @@
     "1.1.2.5"
    ],
    "hps": false,
+   "verdrahtung": [
+    "HPC800iC_3CS8800_BP_-E_Flow7002RS_TH3500_vd1",
+    "HPC800iC_3CS8800_BP_-E_Flow7002RS_TH3500_vd2"
+   ],
    "serien": [
     "CS8800"
    ],
@@ -1440,7 +1691,7 @@
     "vl": 55.0
    },
    "tww": [
-    "WW-AUS1.PDF"
+    "WW-Auslegung_FF27_BH500ERZ.pdf"
    ],
    "hiu": []
   },
@@ -1456,10 +1707,10 @@
    "n": 2,
    "bv_nr": "4000184667",
    "schemata": [
-    "HPC8001"
+    "HPC800iC_2CS8800_BP_-7EM_FF27_1ug"
    ],
    "auslegung": {
-    "datei": "WP-Auslegung.pdf",
+    "datei": "WP-Auslegung_S_2.7.pdf",
     "plz": "88521",
     "ort": "Ertingen",
     "nat": -13.0,
@@ -1478,7 +1729,7 @@
     "vl": 55.0
    },
    "tww": [
-    "Auslegung TWW.pdf"
+    "Auslegung TWW_FF27_BP500-7EM.pdf"
    ],
    "hiu": []
   },
@@ -1494,7 +1745,7 @@
    "n": 1,
    "bv_nr": "4000158790",
    "schemata": [
-    "CS50011"
+    "CS5001AW22_BPE_FF27_TH3500_BP7ERZ_1ug_"
    ],
    "auslegung": {
     "datei": "WP-Auslegung_S_2.7.pdf",
@@ -1517,7 +1768,7 @@
     "vl_angenommen": true
    },
    "tww": [
-    "WW-BER1.PDF"
+    "WW-Bereitung_FF27_BH750ERZ.pdf"
    ],
    "hiu": []
   },
@@ -1533,11 +1784,11 @@
    "n": 2,
    "bv_nr": "4000192230",
    "schemata": [
-    "HPC8001_1-1-1-4",
-    "HPC8002"
+    "HPC800iC_2CS8800_BP_-7EM_FF40_1ug",
+    "HPC800iC_2CS8800_BP_-7EM_FF40_1ug_1g"
    ],
    "auslegung": {
-    "datei": "WP-Auslegung.pdf",
+    "datei": "WP-Auslegung_S_2.7.pdf",
     "plz": "88521",
     "ort": "Ertingen",
     "nat": -13.0,
@@ -1556,7 +1807,7 @@
     "vl": 55.0
    },
    "tww": [
-    "Auslegung TWW.pdf"
+    "Auslegung TWW_FF40_BP750-7EM.pdf"
    ],
    "hiu": []
   },
@@ -1572,7 +1823,7 @@
    "n": 2,
    "bv_nr": "4000159194",
    "schemata": [
-    "2CS5001"
+    "2CS5001_22__2BP1000_B500-6M_FF40_1ug_TH3500"
    ],
    "auslegung": {
     "datei": "WP-Auslegung_S_2.7.pdf",
@@ -1595,8 +1846,7 @@
     "vl_angenommen": true
    },
    "tww": [
-    "Auslegung TWW.pdf",
-    "Auslegung_TWW.pdf"
+    "Auslegung TWW.pdf"
    ],
    "hiu": []
   },
@@ -1612,11 +1862,11 @@
    "n": 3,
    "bv_nr": "4000192299",
    "schemata": [
-    "HPC8001_1-1-1-6",
-    "HPC8002_1-1-1-6"
+    "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug",
+    "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_außen"
    ],
    "auslegung": {
-    "datei": "WP-Auslegung.pdf",
+    "datei": "WP-Auslegung_S_2.7.pdf",
     "plz": "88521",
     "ort": "Ertingen",
     "nat": -13.0,
@@ -1635,7 +1885,7 @@
     "vl": 55.0
    },
    "tww": [
-    "Auslegung TWW.pdf"
+    "Auslegung TWW_FF40_BP750-7EM.pdf"
    ],
    "hiu": []
   },
@@ -1651,7 +1901,7 @@
    "n": 1,
    "bv_nr": "4000159209",
    "schemata": [
-    "CS50011_1-1-1-7"
+    "CS5001_42__2BPE_B6M_1ug_TH3500_FF40"
    ],
    "auslegung": {
     "datei": "WP-Auslegung_S_2.7.pdf",
@@ -1674,7 +1924,7 @@
     "vl_angenommen": true
    },
    "tww": [
-    "WW-BER1.PDF"
+    "WW-Bereitung_FF40_BP500-7EM_BP1000E.pdf"
    ],
    "hiu": []
   },
@@ -1690,10 +1940,10 @@
    "n": 1,
    "bv_nr": "4000180508",
    "schemata": [
-    "CS88001"
+    "CS8800_BP_-7EM_Flow7002RS_TH3500"
    ],
    "auslegung": {
-    "datei": "WP-Auslegung.pdf",
+    "datei": "WP-Auslegung_S_2.6.pdf",
     "plz": "73547",
     "ort": "Lorch",
     "nat": -11.0,
@@ -1713,7 +1963,7 @@
    },
    "tww": [],
    "hiu": [
-    "HIU_Auslegung.pdf"
+    "HIU-Auslegung_4WE.pdf"
    ]
   },
   {
@@ -1731,7 +1981,7 @@
     "HPC800iC_2CS8800_BP_-7EM_Flow7002RS_TH3500"
    ],
    "auslegung": {
-    "datei": "WP-Auslegung.pdf",
+    "datei": "WP-Auslegung_S_2.6.pdf",
     "plz": "88521",
     "ort": "Ertingen",
     "nat": -13.0,
@@ -1751,7 +2001,7 @@
    },
    "tww": [],
    "hiu": [
-    "HIU_Auslegung.pdf"
+    "HIU-Auslegung_6WE.pdf"
    ]
   },
   {
@@ -1766,10 +2016,10 @@
    "n": 1,
    "bv_nr": "4000192941",
    "schemata": [
-    "CS50011_1-1-2-3"
+    "CS5001AW22_BP_-E_Flow7002RS_TH3500"
    ],
    "auslegung": {
-    "datei": "WP-Auslegung.pdf",
+    "datei": "WP-Auslegung_S_2.6.pdf",
     "plz": "88521",
     "ort": "Ertingen",
     "nat": -13.0,
@@ -1790,7 +2040,7 @@
    },
    "tww": [],
    "hiu": [
-    "HIU_Auslegung.pdf"
+    "HIU-Auslegung_8WE.pdf"
    ]
   },
   {
@@ -1808,7 +2058,7 @@
     "HPC800iC_2CS8800_BP_-E_Flow7002RS_TH3500"
    ],
    "auslegung": {
-    "datei": "WP-Auslegung.pdf",
+    "datei": "WP-Auslegung_S_2.7.3.pdf",
     "plz": "88521",
     "ort": "Ertingen",
     "nat": -13.0,
@@ -1828,7 +2078,7 @@
    },
    "tww": [],
    "hiu": [
-    "HIU_Auslegung.pdf"
+    "HIU-Auslegung_10WE.pdf"
    ]
   },
   {
@@ -1846,7 +2096,7 @@
     "HPC800iC_3CS8800_BP_-E_Flow7002RS_TH3500"
    ],
    "auslegung": {
-    "datei": "WP-Auslegung.pdf",
+    "datei": "WP-Auslegung_S_2.7_3.pdf",
     "plz": "88521",
     "ort": "Ertingen",
     "nat": -13.0,
@@ -1866,7 +2116,7 @@
    },
    "tww": [],
    "hiu": [
-    "HIU_Auslegung.pdf"
+    "HIU-Auslegung_12WE.pdf"
    ]
   },
   {
@@ -1881,10 +2131,10 @@
    "n": 1,
    "bv_nr": "4000161983",
    "schemata": [
-    "CS50011_1-1-2-6"
+    "CS5001_2BP_-7EM_Flow7002RS_TH3500"
    ],
    "auslegung": {
-    "datei": "WP-Auslegung.pdf",
+    "datei": "WP-Auslegung_S_2.7_3.pdf",
     "plz": "88521",
     "ort": "Ertingen",
     "nat": -13.0,
@@ -1905,7 +2155,7 @@
    },
    "tww": [],
    "hiu": [
-    "HIU_Auslegung.pdf"
+    "HIU-Auslegung_14WE_CS5001AW42.pdf"
    ]
   },
   {
@@ -1920,10 +2170,10 @@
    "n": 2,
    "bv_nr": "4000193091",
    "schemata": [
-    "2CS5001_1-1-2-7"
+    "2CS5001_2BP_-7EM_Flow7002RS_TH3500"
    ],
    "auslegung": {
-    "datei": "WP-Auslegung.pdf",
+    "datei": "WP-Auslegung_S_2.7_3.pdf",
     "plz": "88521",
     "ort": "Ertingen",
     "nat": -13.0,
@@ -1944,7 +2194,7 @@
    },
    "tww": [],
    "hiu": [
-    "HIU_Auslegung.pdf"
+    "HIU-Auslegung_16WE_2xCS5001AW22.pdf"
    ]
   },
   {
@@ -1996,7 +2246,7 @@
    "bv_nr": "4000184656",
    "schemata": [
     "6721897001",
-    "HPC8001_1-1-3-2"
+    "HPC800iC_2CS8800_BP500-7EM_1ug"
    ],
    "auslegung": {
     "datei": "WP-Auslegung_S_2.7.3.pdf",
@@ -2069,7 +2319,8 @@
    "n": 2,
    "bv_nr": "4000192430",
    "schemata": [
-    "HPC8001_1-1-3-2"
+    "HPC800iC_2CS8800_BP_-7EM_FF40_1ug_1g",
+    "HPC800iC_2CS8800_BP500-7EM_1ug"
    ],
    "auslegung": {
     "datei": "WP-Auslegung_S_2.7.3.pdf",
@@ -2106,7 +2357,7 @@
    "bv_nr": "4000192448",
    "schemata": [
     "6721897001",
-    "HPC8001_1-1-3-5"
+    "HPC800iC_3CS8800_BP500-7EM_1ug_außen"
    ],
    "auslegung": {
     "datei": "WP-Auslegung_S_2.7.3.pdf",
@@ -2142,7 +2393,7 @@
    "n": 2,
    "bv_nr": "4000160679",
    "schemata": [
-    "14WE_51"
+    "14WE_50KW_2CS5001_22__BP1000_1ug"
    ],
    "auslegung": {
     "datei": "WP-Auslegung_S_2.7_3.pdf",
@@ -2252,10 +2503,10 @@
    "n": 1,
    "bv_nr": "4000161192",
    "schemata": [
-    "CC80001"
+    "CC8000_GC7000F_CS5001_BH-6ERZ_BP_FF40_1ug_Loadplus_Hit"
    ],
    "auslegung": {
-    "datei": "WP-Auslegung.pdf",
+    "datei": "WP-Auslegung_S_2.7.pdf",
     "plz": "88521",
     "ort": "Ertingen",
     "nat": -13.0,
@@ -2275,8 +2526,7 @@
     "vl_angenommen": true
    },
    "tww": [
-    "Auslegung TWW.pdf",
-    "Auslegung_TWW.pdf"
+    "Auslegung TWW.pdf"
    ],
    "hiu": []
   },
@@ -2292,10 +2542,10 @@
    "n": 1,
    "bv_nr": "4000160994",
    "schemata": [
-    "CC80001_1-2-1-2"
+    "CC8000_GC7000WP_CS5001_BH-6ERZ_BP_FF40_1ug_Loadplus_Hit"
    ],
    "auslegung": {
-    "datei": "WP-Auslegung.pdf",
+    "datei": "WP-Auslegung_S_2.7.pdf",
     "plz": "88521",
     "ort": "Ertingen",
     "nat": -13.0,
@@ -2315,8 +2565,7 @@
     "vl_angenommen": true
    },
    "tww": [
-    "Auslegung TWW.pdf",
-    "Auslegung_TWW.pdf"
+    "Auslegung TWW.pdf"
    ],
    "hiu": []
   },
@@ -2332,7 +2581,7 @@
    "n": 1,
    "bv_nr": "4000161224",
    "schemata": [
-    "CC80001_1-2-1-3"
+    "CC8000_GC7000F_CS5001_2SCI-3_FF40_1ug_Loadplus_Hit"
    ],
    "auslegung": {
     "datei": "WP-Auslegung.pdf",
@@ -2355,8 +2604,7 @@
     "vl_angenommen": true
    },
    "tww": [
-    "Auslegung TWW.pdf",
-    "Auslegung_TWW.pdf"
+    "Auslegung TWW.pdf"
    ],
    "hiu": []
   },
@@ -2372,7 +2620,7 @@
    "n": 1,
    "bv_nr": "4000161090",
    "schemata": [
-    "CC80001_1-2-1-4"
+    "CC8000_GC7000WP_CS5001_2SCI-3_FF40_1ug_Loadplus_Hit"
    ],
    "auslegung": {
     "datei": "WP-Auslegung.pdf",
@@ -2395,8 +2643,7 @@
     "vl_angenommen": true
    },
    "tww": [
-    "Auslegung TWW.pdf",
-    "Auslegung_TWW.pdf"
+    "Auslegung TWW.pdf"
    ],
    "hiu": []
   },
@@ -2412,7 +2659,7 @@
    "n": 1,
    "bv_nr": "4000161271",
    "schemata": [
-    "CC80001_1-2-1-5"
+    "CC8000_GC7000F_CS5001_2SCI-3_FF54_1ug_Loadplus_Hit"
    ],
    "auslegung": {
     "datei": "WP-Auslegung.pdf",
@@ -2435,8 +2682,7 @@
     "vl_angenommen": true
    },
    "tww": [
-    "Auslegung TWW.pdf",
-    "Auslegung_TWW.pdf"
+    "Auslegung TWW.pdf"
    ],
    "hiu": []
   },
@@ -2452,10 +2698,10 @@
    "n": 1,
    "bv_nr": "4000161546",
    "schemata": [
-    "CC80001_1-2-2-1"
+    "CC8000_GC9800_1xCS5001_2xBP_Flow"
    ],
    "auslegung": {
-    "datei": "WP-Auslegung.pdf",
+    "datei": "Auslegung WP_S_2.7.3.pdf",
     "plz": "88521",
     "ort": "Ertingen",
     "nat": -13.0,
@@ -2476,7 +2722,7 @@
    },
    "tww": [],
    "hiu": [
-    "HIU_Auslegung.pdf"
+    "HIU-Auslegung_10WE.pdf"
    ]
   },
   {
@@ -2491,10 +2737,10 @@
    "n": 1,
    "bv_nr": "4000161554",
    "schemata": [
-    "CC80001_1-2-2-2"
+    "CC8000_GC9800_1xCS5001_2xBP_Flow_1-2-2-2"
    ],
    "auslegung": {
-    "datei": "WP-Auslegung.pdf",
+    "datei": "Auslegung WP_S_2.7.3.pdf",
     "plz": "88521",
     "ort": "Ertingen",
     "nat": -13.0,
@@ -2515,7 +2761,7 @@
    },
    "tww": [],
    "hiu": [
-    "HIU_Auslegung.pdf"
+    "HIU_Auslegung 14WE.pdf"
    ]
   },
   {
@@ -2530,10 +2776,10 @@
    "n": 1,
    "bv_nr": "4000161564",
    "schemata": [
-    "CC80001_1-2-2-3"
+    "CC8000_GC7000F_1xCS5001_2xBP_Flow"
    ],
    "auslegung": {
-    "datei": "WP-Auslegung.pdf",
+    "datei": "Auslegung WP 2.7.3.pdf",
     "plz": "88521",
     "ort": "Ertingen",
     "nat": -13.0,
@@ -2554,7 +2800,7 @@
    },
    "tww": [],
    "hiu": [
-    "HIU_Auslegung.pdf"
+    "HIU_Auslegung 16WE.pdf"
    ]
   },
   {
@@ -2569,10 +2815,10 @@
    "n": 1,
    "bv_nr": "4000161561",
    "schemata": [
-    "CC80001_1-2-2-4"
+    "CC8000_GC7000WP_CS5001_2xBP_Flow7002"
    ],
    "auslegung": {
-    "datei": "WP-Auslegung.pdf",
+    "datei": "Auslegung WP 2.7.3.pdf",
     "plz": "88521",
     "ort": "Ertingen",
     "nat": -13.0,
@@ -2593,7 +2839,7 @@
    },
    "tww": [],
    "hiu": [
-    "HIU_Auslegung.pdf"
+    "HIU_Auslegung 16WE.pdf"
    ]
   },
   {
@@ -2608,7 +2854,7 @@
    "n": 1,
    "bv_nr": "4000161755",
    "schemata": [
-    "CC80001_1-2-3-1"
+    "CC8000_G9800iWH_CS5001_BP_1ug"
    ],
    "auslegung": {
     "datei": "Auslegung WP_2.7.pdf",
@@ -2645,7 +2891,7 @@
    "n": 1,
    "bv_nr": "4000192843",
    "schemata": [
-    "CC80001_1-2-3-2"
+    "CC8000_G9800iWH_CS5001_BP_1ug_1-2-3-2"
    ],
    "auslegung": {
     "datei": "Auslegung WP_2.7.pdf",
@@ -2682,7 +2928,7 @@
    "n": 1,
    "bv_nr": "4000161654",
    "schemata": [
-    "CC80001_1-2-3-3"
+    "CC8000_GC7000F_CS5001_BP_1ug"
    ],
    "auslegung": {
     "datei": "WP-Auslegung_S_2.7.pdf",
@@ -2719,7 +2965,7 @@
    "n": 1,
    "bv_nr": "4000161635",
    "schemata": [
-    "CC80001_1-2-3-4"
+    "CC8000_GC7000WP_CS5001_BP_1ug"
    ],
    "auslegung": {
     "datei": "WP-Auslegung_S_2.7.pdf",
@@ -2756,7 +3002,7 @@
    "n": 1,
    "bv_nr": "4000161674",
    "schemata": [
-    "GC98001"
+    "GC9800W_H_MH200-1_BP-7EMR_FF_1g"
    ],
    "auslegung": {
     "datei": "WP-Auslegung_S_2.7.pdf",
@@ -2778,8 +3024,7 @@
     "vl": 55.0
    },
    "tww": [
-    "Auslegung TWW.pdf",
-    "Auslegung_TWW.pdf"
+    "Auslegung TWW.pdf"
    ],
    "hiu": []
   },
@@ -2795,7 +3040,7 @@
    "n": 1,
    "bv_nr": "4000161748",
    "schemata": [
-    "GC98001"
+    "GC9800W_H_MH200-1_BP-7EMR_FF_1g"
    ],
    "auslegung": {
     "datei": "WP-Auslegung_S_2.7.pdf",
@@ -2817,8 +3062,7 @@
     "vl": 55.0
    },
    "tww": [
-    "Auslegung TWW.pdf",
-    "Auslegung_TWW.pdf"
+    "Auslegung TWW.pdf"
    ],
    "hiu": []
   },
@@ -2834,7 +3078,7 @@
    "n": 1,
    "bv_nr": "4000162008",
    "schemata": [
-    "GC98001_1-3-2-1"
+    "GC9800iWA_CS6800_2xBP_7EM_Flow7002RS"
    ],
    "auslegung": {
     "datei": "Auslegung WP 2.7.pdf",
@@ -2857,8 +3101,7 @@
    },
    "tww": [],
    "hiu": [
-    "HIU_Auslegung 6WE.pdf",
-    "HIU_Auslegung.pdf"
+    "HIU_Auslegung 6WE.pdf"
    ]
   },
   {
@@ -2873,7 +3116,7 @@
    "n": 1,
    "bv_nr": "4000162137",
    "schemata": [
-    "GC98001_1-3-2-2"
+    "GC9800iWA_CS6800_2xBP_Flow7002RS"
    ],
    "auslegung": {
     "datei": "Auslegung WP 2.7.pdf",
@@ -2896,8 +3139,7 @@
    },
    "tww": [],
    "hiu": [
-    "HIU_Auslegung 8WE.pdf",
-    "HIU_Auslegung.pdf"
+    "HIU_Auslegung 8WE.pdf"
    ]
   },
   {
@@ -2984,7 +3226,7 @@
    "n": 1,
    "bv_nr": "4000169907",
    "schemata": [
-    "CS58001"
+    "CS5800_AWMB_BH-5_BP-7ERZ_FF27_1ug_TH3500"
    ],
    "auslegung": {
     "datei": "Auslegung WP.pdf",
@@ -3006,8 +3248,7 @@
     "vl": 35.0
    },
    "tww": [
-    "Auslegung TWW.pdf",
-    "Auslegung_TWW.pdf"
+    "Auslegung TWW.pdf"
    ],
    "hiu": []
   },
@@ -3023,7 +3264,7 @@
    "n": 1,
    "bv_nr": "4000179575",
    "schemata": [
-    "CS88001_2-1-1-2"
+    "CS8800_AWE_BH-5_BP-7ERZ_FF27_1ug_TH3500"
    ],
    "auslegung": {
     "datei": "Auslegung WP.pdf",
@@ -3045,8 +3286,7 @@
     "vl": 35.0
    },
    "tww": [
-    "Auslegung TWW.pdf",
-    "Auslegung_TWW.pdf"
+    "Auslegung TWW.pdf"
    ],
    "hiu": []
   },
@@ -3085,7 +3325,6 @@
     "vl_angenommen": true
    },
    "tww": [
-    "Auslegung TWW.pdf",
     "Auslegung TWW.pdf"
    ],
    "hiu": []
@@ -3124,7 +3363,6 @@
     "vl": 35.0
    },
    "tww": [
-    "Auslegung TWW.pdf",
     "Auslegung TWW.pdf"
    ],
    "hiu": []
@@ -3163,7 +3401,6 @@
     "vl": 35.0
    },
    "tww": [
-    "Auslegung TWW.pdf",
     "Auslegung TWW.pdf"
    ],
    "hiu": []
@@ -3180,8 +3417,8 @@
    "n": 3,
    "bv_nr": "4000194064",
    "schemata": [
-    "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug",
-    "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_au_U00dfen"
+    "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_2-1-1-6",
+    "HPC800iC_3CS8800_2BP500-7EM_FF40_1ug_außen_2-1-1-6"
    ],
    "auslegung": {
     "datei": "Auslegung WP.pdf",
@@ -3203,7 +3440,6 @@
     "vl": 35.0
    },
    "tww": [
-    "Auslegung TWW.pdf",
     "Auslegung TWW.pdf"
    ],
    "hiu": []
@@ -3243,7 +3479,6 @@
     "vl_angenommen": true
    },
    "tww": [
-    "Auslegung TWW.pdf",
     "Auslegung TWW.pdf"
    ],
    "hiu": []
@@ -3263,7 +3498,7 @@
     "4WE_2L_CS5800_BP7EM_HPS"
    ],
    "auslegung": {
-    "datei": "Auslegung_WP.pdf",
+    "datei": "Auslegung WP.pdf",
     "plz": "88521",
     "ort": "Ertingen",
     "nat": -13.0,
@@ -3283,12 +3518,12 @@
    },
    "tww": [],
    "hiu": [
-    "HIU_Auslegung.pdf"
+    "HIU-Auslegung_4WE_CS580012ORT.pdf"
    ]
   },
   {
    "id": "2.1.2.2",
-   "ordner": "2.1.2.2_6_WE_2L_CS8800iAW15ORT",
+   "ordner": "2.1.2.2_6 WE_2L_CS8800iAW15ORT",
    "gebaeude": "neubau",
    "system": "mono",
    "ww": "hiu",
@@ -3365,7 +3600,7 @@
   },
   {
    "id": "2.1.2.4",
-   "ordner": "2.1.2.4_10_WE_2L_2xCS8800iAW13",
+   "ordner": "2.1.2.4_10 WE_2L_2xCS8800iAW13",
    "gebaeude": "neubau",
    "system": "mono",
    "ww": "hiu",
@@ -3454,7 +3689,7 @@
     "14WE_2L_3CS8800_2BP-7EM_HPS"
    ],
    "auslegung": {
-    "datei": "Auslegung_WP.pdf",
+    "datei": "Auslegung WP.pdf",
     "plz": "88521",
     "ort": "Ertingen",
     "nat": -13.0,
@@ -3474,7 +3709,7 @@
    },
    "tww": [],
    "hiu": [
-    "HIU_Auslegung.pdf"
+    "HIU-Auslegung_14WE.pdf"
    ]
   },
   {
